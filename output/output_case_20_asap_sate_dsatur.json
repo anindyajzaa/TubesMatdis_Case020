@@ -1,7 +1,7 @@
 {
   "metadata": {
     "case_id": "case_20_asap_sate",
-    "title": "Pengaturan Giliran Evakuasi: Asap Sate di Kawasan Malioboro",
+    "title": "Pengaturan Giliran Membakar Sate: Asap Sate di Kawasan Malioboro",
     "description": "Graph Coloring / Conflict Scheduling. Node = lokasi tukang sate di sekitar Malioboro, warna = time-slot giliran membakar sate. Dua titik yang terhubung jalan tidak boleh satu slot agar asap tidak menumpuk. Bobot edge = jarak jalan (meter). Event: asap sate menutup visibilitas di satu titik dan menyebar sejauh radius tertentu.",
     "algorithm": "DSATUR"
   },
@@ -1195,7 +1195,7 @@
       "event_type": "EVENT_SMOKE",
       "mutations": {
         "phase": "event",
-        "action_narrative": "Asap sate muncul di Pasar Sore Malioboro (Slot 4), menyebar 300 m. Titik dalam jangkauan: Jl. BeringHarjo (89 m), Jl. Pabringan (110 m), Hamzah Batik (170 m), Teras Malioboro 1 (199 m), Jl. Margo Mulyo (208 m), Kawasan Wisata Malioboro (279 m), Kebaya Bu Pur (299 m). 4 titik baru dianggap bentrok dengannya.",
+        "action_narrative": "Asap sate muncul di Jl. Tilarso (Slot 6), menyebar 300 m. Titik dalam jangkauan: Jl. Mojar (100 m), Jl. Limaran (100 m), Jl. Mayor Suryotomo (200 m), Jl. Panembahan Senopati (210 m), Jl. Sriwedani (250 m), Taman Budaya Yogyakarta (280 m). 2 titik baru dianggap bentrok dengannya.",
         "colors": {
           "0": 0,
           "1": 1,
@@ -1220,38 +1220,27 @@
         },
         "conflict_edges": [
           [
-            0,
-            9
+            12,
+            16
           ],
           [
-            2,
-            9
-          ],
-          [
-            7,
-            9
-          ],
-          [
-            9,
-            13
+            15,
+            16
           ]
         ],
-        "target_node": 9,
+        "target_node": 16,
         "radius": 300,
         "reach": {
-          "6": 89.0,
-          "10": 110.0,
-          "8": 170.0,
-          "7": 199.0,
-          "13": 208.0,
-          "0": 279.0,
-          "2": 299.0
+          "11": 100.0,
+          "17": 100.0,
+          "3": 200.0,
+          "19": 210.0,
+          "15": 250.0,
+          "12": 280.0
         },
         "new_conflicts": [
-          0,
-          2,
-          7,
-          13
+          12,
+          15
         ],
         "slots_before": 6
       }
@@ -1286,20 +1275,12 @@
         },
         "conflict_edges": [
           [
-            0,
-            9
+            12,
+            16
           ],
           [
-            2,
-            9
-          ],
-          [
-            7,
-            9
-          ],
-          [
-            9,
-            13
+            15,
+            16
           ]
         ]
       }
@@ -1334,20 +1315,12 @@
         },
         "conflict_edges": [
           [
-            0,
-            9
+            12,
+            16
           ],
           [
-            2,
-            9
-          ],
-          [
-            7,
-            9
-          ],
-          [
-            9,
-            13
+            15,
+            16
           ]
         ],
         "num_colors": 6,
