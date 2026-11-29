@@ -260,6 +260,29 @@
       ]
     },
     {
+      "from": 3,
+      "to": 19,
+      "weight": 300.0,
+      "via": [
+        [
+          66.0,
+          41.3
+        ],
+        [
+          66.5,
+          31.0
+        ],
+        [
+          66.8,
+          21.2
+        ],
+        [
+          67.2,
+          14.2
+        ]
+      ]
+    },
+    {
       "from": 17,
       "to": 19,
       "weight": 130.0,
@@ -389,6 +412,21 @@
     },
     {
       "from": 8,
+      "to": 14,
+      "weight": 220.0,
+      "via": [
+        [
+          14.6,
+          31.2
+        ],
+        [
+          20.8,
+          31.3
+        ]
+      ]
+    },
+    {
+      "from": 8,
       "to": 9,
       "weight": 170.0,
       "via": []
@@ -418,47 +456,12 @@
     },
     {
       "from": 9,
-      "to": 12,
-      "weight": 350.0,
+      "to": 15,
+      "weight": 400.0,
       "via": [
         [
           45.2,
           41.3
-        ],
-        [
-          46.3,
-          20.3
-        ],
-        [
-          40.3,
-          20.2
-        ],
-        [
-          39.8,
-          25.5
-        ]
-      ]
-    },
-    {
-      "from": 10,
-      "to": 12,
-      "weight": 230.0,
-      "via": [
-        [
-          45.2,
-          41.3
-        ],
-        [
-          46.3,
-          20.3
-        ],
-        [
-          40.3,
-          20.2
-        ],
-        [
-          39.8,
-          25.5
         ]
       ]
     },
@@ -475,41 +478,162 @@
     },
     {
       "from": 10,
-      "to": 11,
-      "weight": 350.0,
-      "via": []
-    },
-    {
-      "from": 11,
-      "to": 16,
-      "weight": 110.0,
-      "via": []
-    },
-    {
-      "from": 16,
-      "to": 17,
-      "weight": 190.0,
-      "via": []
-    },
-    {
-      "from": 17,
-      "to": 19,
-      "weight": 130.0,
+      "to": 15,
+      "weight": 300.0,
       "via": [
         [
-          57.0,
-          8.0
+          45.2,
+          41.3
         ]
       ]
     },
     {
       "from": 6,
-      "to": 1,
-      "weight": 110.0,
+      "to": 15,
+      "weight": 400.0,
+      "via": [
+        [
+          35.2,
+          41.3
+        ],
+        [
+          45.2,
+          41.3
+        ]
+      ]
+    },
+    {
+      "from": 6,
+      "to": 2,
+      "weight": 210.0,
       "via": [
         [
           34.6,
           55.5
+        ]
+      ]
+    },
+    {
+      "from": 12,
+      "to": 15,
+      "weight": 30.0,
+      "via": [
+        [
+          39.8,
+          25.5
+        ],
+        [
+          40.3,
+          20.2
+        ]
+      ]
+    },
+    {
+      "from": 11,
+      "to": 17,
+      "weight": 110.0,
+      "via": [
+        [
+          66.5,
+          31.0
+        ],
+        [
+          66.8,
+          21.2
+        ],
+        [
+          67.2,
+          14.2
+        ]
+      ]
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "weight": 250.0,
+      "via": []
+    },
+    {
+      "from": 11,
+      "to": 16,
+      "weight": 100.0,
+      "via": []
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "weight": 100.0,
+      "via": []
+    },
+    {
+      "from": 10,
+      "to": 16,
+      "weight": 350.0,
+      "via": [
+        [
+          66.0,
+          41.3
+        ],
+        [
+          66.5,
+          31.0
+        ],
+        [
+          66.8,
+          21.2
+        ]
+      ]
+    },
+    {
+      "from": 10,
+      "to": 17,
+      "weight": 450.0,
+      "via": [
+        [
+          66.0,
+          41.3
+        ],
+        [
+          66.5,
+          31.0
+        ],
+        [
+          66.8,
+          21.2
+        ],
+        [
+          67.2,
+          14.2
+        ]
+      ]
+    },
+    {
+      "from": 17,
+      "to": 15,
+      "weight": 150.0,
+      "via": [
+        [
+          57.0,
+          8.0
+        ],
+        [
+          46.8,
+          8.5
+        ]
+      ]
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "weight": 500.0,
+      "via": [
+        [
+          57.0,
+          8.0
+        ],
+        [
+          46.8,
+          8.5
         ]
       ]
     }
@@ -524,28 +648,29 @@
       "key": "greedy",
       "title": "Greedy (urut ID)",
       "summary": {
-        "slots_awal": 3,
-        "slots_event": 4,
+        "slots_awal": 6,
+        "slots_event": 6,
         "steps_awal": 22,
-        "steps_total": 28,
-        "recolored": [
-          1,
-          7,
-          13
-        ],
+        "steps_total": 25,
+        "recolored": [],
         "conflicts": 0,
-        "ms_awal": 0.6938,
-        "ms_event": 0.3932,
+        "ms_awal": 0.2982,
+        "ms_event": 0.1237,
         "sizes_awal": {
-          "0": 11,
-          "1": 6,
-          "2": 3
+          "0": 8,
+          "1": 5,
+          "2": 3,
+          "3": 2,
+          "4": 1,
+          "5": 1
         },
         "sizes_event": {
-          "0": 11,
-          "1": 3,
-          "2": 5,
-          "3": 1
+          "0": 8,
+          "1": 5,
+          "2": 3,
+          "3": 2,
+          "4": 1,
+          "5": 1
         }
       },
       "frames": [
@@ -553,7 +678,7 @@
           "step": 1,
           "type": "INITIALIZATION",
           "phase": "awal",
-          "text": "Mulai Greedy: 20 titik dan 29 jalan, semua titik belum punya slot.",
+          "text": "Mulai Greedy: 20 titik dan 38 jalan, semua titik belum punya slot.",
           "colors": {
             "0": null,
             "1": null,
@@ -784,7 +909,7 @@
           "step": 8,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. BeringHarjo dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2.",
+          "text": "Jl. BeringHarjo dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -792,7 +917,7 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": null,
             "8": null,
             "9": null,
@@ -825,7 +950,7 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": null,
             "9": null,
@@ -858,7 +983,7 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
             "9": null,
@@ -883,7 +1008,7 @@
           "step": 11,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Pasar Sore Malioboro dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1.",
+          "text": "Pasar Sore Malioboro dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -891,10 +1016,10 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 2,
             "10": null,
             "11": null,
             "12": null,
@@ -916,7 +1041,7 @@
           "step": 12,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Pabringan dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2.",
+          "text": "Jl. Pabringan dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2, Slot 3.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -924,11 +1049,11 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
+            "9": 2,
+            "10": 0,
             "11": null,
             "12": null,
             "13": null,
@@ -949,7 +1074,7 @@
           "step": 13,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Mojar dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2, Slot 3.",
+          "text": "Jl. Mojar dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -957,12 +1082,12 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": null,
             "13": null,
             "14": null,
@@ -982,7 +1107,7 @@
           "step": 14,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Taman Budaya Yogyakarta dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2, Slot 3.",
+          "text": "Taman Budaya Yogyakarta dapat Slot 1. Slot yang sudah dipakai tetangganya: belum ada.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -990,12 +1115,12 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": null,
             "14": null,
@@ -1023,12 +1148,12 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
             "14": null,
@@ -1048,7 +1173,7 @@
           "step": 16,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Museum Benteng Vredeburg dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2.",
+          "text": "Museum Benteng Vredeburg dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1056,15 +1181,15 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
-            "14": 0,
+            "14": 2,
             "15": null,
             "16": null,
             "17": null,
@@ -1081,7 +1206,7 @@
           "step": 17,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Sriwedani dapat Slot 1. Slot yang sudah dipakai tetangganya: belum ada.",
+          "text": "Jl. Sriwedani dapat Slot 4. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1089,16 +1214,16 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 0,
+            "14": 2,
+            "15": 3,
             "16": null,
             "17": null,
             "18": null,
@@ -1114,7 +1239,7 @@
           "step": 18,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Tilarso dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2.",
+          "text": "Jl. Tilarso dapat Slot 4. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1122,17 +1247,17 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 0,
-            "16": 2,
+            "14": 2,
+            "15": 3,
+            "16": 3,
             "17": null,
             "18": null,
             "19": null
@@ -1147,7 +1272,7 @@
           "step": 19,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Limaran dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2, Slot 3.",
+          "text": "Jl. Limaran dapat Slot 5. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3, Slot 4.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1155,18 +1280,18 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
+            "14": 2,
+            "15": 3,
+            "16": 3,
+            "17": 4,
             "18": null,
             "19": null
           },
@@ -1180,7 +1305,7 @@
           "step": 20,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Titik Nol Kilometer Yogyakarta dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2.",
+          "text": "Titik Nol Kilometer Yogyakarta dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2, Slot 4, Slot 5.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1188,19 +1313,19 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
+            "14": 2,
+            "15": 3,
+            "16": 3,
+            "17": 4,
+            "18": 0,
             "19": null
           },
           "current": 18,
@@ -1213,7 +1338,7 @@
           "step": 21,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Panembahan Senopati dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1, Slot 3.",
+          "text": "Jl. Panembahan Senopati dapat Slot 6. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3, Slot 4, Slot 5.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1221,20 +1346,20 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
-            "19": 1
+            "14": 2,
+            "15": 3,
+            "16": 3,
+            "17": 4,
+            "18": 0,
+            "19": 5
           },
           "current": 19,
           "uncolored": [],
@@ -1246,7 +1371,7 @@
           "step": 22,
           "type": "DONE",
           "phase": "awal",
-          "text": "Greedy selesai: 3 slot dipakai, konflik tersisa 0.",
+          "text": "Greedy selesai: 6 slot dipakai, konflik tersisa 0.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1254,20 +1379,20 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
-            "19": 1
+            "14": 2,
+            "15": 3,
+            "16": 3,
+            "17": 4,
+            "18": 0,
+            "19": 5
           },
           "current": null,
           "uncolored": [],
@@ -1279,7 +1404,7 @@
           "step": 23,
           "type": "EVENT_SMOKE",
           "phase": "event",
-          "text": "Asap sate muncul di Pasar Sore Malioboro (Slot 2), menyebar 300 m. Titik dalam jangkauan: Jl. BeringHarjo (89 m), Jl. Pabringan (110 m), Hamzah Batik (170 m), Jl. Remujung (199 m), Teras Malioboro 1 (199 m), Jl. Margo Mulyo (208 m), Kawasan Wisata Malioboro (279 m). 4 titik baru dianggap bentrok dengannya.",
+          "text": "Asap sate muncul di Pasar Sore Malioboro (Slot 3), menyebar 300 m. Titik dalam jangkauan: Jl. BeringHarjo (89 m), Jl. Pabringan (110 m), Hamzah Batik (170 m), Teras Malioboro 1 (199 m), Jl. Margo Mulyo (208 m), Kawasan Wisata Malioboro (279 m), Kebaya Bu Pur (299 m). 4 titik baru dianggap bentrok dengannya.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1287,20 +1412,20 @@
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
+            "6": 1,
             "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
-            "19": 1
+            "14": 2,
+            "15": 3,
+            "16": 3,
+            "17": 4,
+            "18": 0,
+            "19": 5
           },
           "current": 9,
           "uncolored": [],
@@ -1308,10 +1433,10 @@
             "6": 89.0,
             "10": 110.0,
             "8": 170.0,
-            "1": 199.0,
             "7": 199.0,
             "13": 208.0,
-            "0": 279.0
+            "0": 279.0,
+            "2": 299.0
           },
           "conflict_edges": [
             [
@@ -1319,7 +1444,7 @@
               9
             ],
             [
-              1,
+              2,
               9
             ],
             [
@@ -1338,37 +1463,33 @@
         },
         {
           "step": 24,
-          "type": "UNCOLOR",
+          "type": "NO_CLASH",
           "phase": "event",
-          "text": "Slot dicabut dari: Jl. Remujung, Teras Malioboro 1, Jl. Margo Mulyo (sama-sama Slot 2 dengan Pasar Sore Malioboro).",
+          "text": "Tidak ada titik yang bentrok, semua slot tetap.",
           "colors": {
             "0": 0,
-            "1": null,
+            "1": 1,
             "2": 0,
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
-            "7": null,
+            "6": 1,
+            "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
-            "13": null,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
-            "19": 1
+            "13": 1,
+            "14": 2,
+            "15": 3,
+            "16": 3,
+            "17": 4,
+            "18": 0,
+            "19": 5
           },
           "current": null,
-          "uncolored": [
-            1,
-            7,
-            13
-          ],
+          "uncolored": [],
           "reach": {},
           "conflict_edges": [
             [
@@ -1376,7 +1497,7 @@
               9
             ],
             [
-              1,
+              2,
               9
             ],
             [
@@ -1395,189 +1516,30 @@
         },
         {
           "step": 25,
-          "type": "RECOLOR",
-          "phase": "event",
-          "text": "Jl. Remujung dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2.",
-          "colors": {
-            "0": 0,
-            "1": 2,
-            "2": 0,
-            "3": 1,
-            "4": 0,
-            "5": 0,
-            "6": 0,
-            "7": null,
-            "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
-            "12": 0,
-            "13": null,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
-            "19": 1
-          },
-          "current": 1,
-          "uncolored": [],
-          "reach": {},
-          "conflict_edges": [
-            [
-              0,
-              9
-            ],
-            [
-              1,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
-            ]
-          ],
-          "smoke": {
-            "node": 9,
-            "radius": 300
-          }
-        },
-        {
-          "step": 26,
-          "type": "RECOLOR",
-          "phase": "event",
-          "text": "Teras Malioboro 1 dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2.",
-          "colors": {
-            "0": 0,
-            "1": 2,
-            "2": 0,
-            "3": 1,
-            "4": 0,
-            "5": 0,
-            "6": 0,
-            "7": 2,
-            "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
-            "12": 0,
-            "13": null,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
-            "19": 1
-          },
-          "current": 7,
-          "uncolored": [],
-          "reach": {},
-          "conflict_edges": [
-            [
-              0,
-              9
-            ],
-            [
-              1,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
-            ]
-          ],
-          "smoke": {
-            "node": 9,
-            "radius": 300
-          }
-        },
-        {
-          "step": 27,
-          "type": "RECOLOR",
-          "phase": "event",
-          "text": "Jl. Margo Mulyo dapat Slot 4. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3.",
-          "colors": {
-            "0": 0,
-            "1": 2,
-            "2": 0,
-            "3": 1,
-            "4": 0,
-            "5": 0,
-            "6": 0,
-            "7": 2,
-            "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
-            "12": 0,
-            "13": 3,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
-            "19": 1
-          },
-          "current": 13,
-          "uncolored": [],
-          "reach": {},
-          "conflict_edges": [
-            [
-              0,
-              9
-            ],
-            [
-              1,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
-            ]
-          ],
-          "smoke": {
-            "node": 9,
-            "radius": 300
-          }
-        },
-        {
-          "step": 28,
           "type": "DONE",
           "phase": "event",
-          "text": "Selesai setelah asap: 4 slot dipakai, konflik tersisa 0.",
+          "text": "Selesai setelah asap: 6 slot dipakai, konflik tersisa 0.",
           "colors": {
             "0": 0,
-            "1": 2,
+            "1": 1,
             "2": 0,
             "3": 1,
             "4": 0,
             "5": 0,
-            "6": 0,
-            "7": 2,
+            "6": 1,
+            "7": 1,
             "8": 0,
-            "9": 1,
-            "10": 2,
-            "11": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
             "12": 0,
-            "13": 3,
-            "14": 0,
-            "15": 0,
-            "16": 2,
-            "17": 0,
-            "18": 2,
-            "19": 1
+            "13": 1,
+            "14": 2,
+            "15": 3,
+            "16": 3,
+            "17": 4,
+            "18": 0,
+            "19": 5
           },
           "current": null,
           "uncolored": [],
@@ -1588,7 +1550,7 @@
               9
             ],
             [
-              1,
+              2,
               9
             ],
             [
@@ -1611,27 +1573,29 @@
       "key": "dsatur",
       "title": "DSATUR",
       "summary": {
-        "slots_awal": 3,
-        "slots_event": 4,
+        "slots_awal": 6,
+        "slots_event": 6,
         "steps_awal": 22,
-        "steps_total": 27,
-        "recolored": [
-          0,
-          13
-        ],
+        "steps_total": 25,
+        "recolored": [],
         "conflicts": 0,
-        "ms_awal": 0.9734,
-        "ms_event": 0.3567,
+        "ms_awal": 0.4505,
+        "ms_event": 0.1439,
         "sizes_awal": {
           "0": 8,
           "1": 5,
-          "2": 7
+          "2": 3,
+          "3": 2,
+          "4": 1,
+          "5": 1
         },
         "sizes_event": {
           "0": 8,
-          "1": 3,
-          "2": 8,
-          "3": 1
+          "1": 5,
+          "2": 3,
+          "3": 2,
+          "4": 1,
+          "5": 1
         }
       },
       "frames": [
@@ -1639,7 +1603,7 @@
           "step": 1,
           "type": "INITIALIZATION",
           "phase": "awal",
-          "text": "Mulai DSATUR: 20 titik dan 29 jalan, semua titik belum punya slot.",
+          "text": "Mulai DSATUR: 20 titik dan 38 jalan, semua titik belum punya slot.",
           "colors": {
             "0": null,
             "1": null,
@@ -1672,7 +1636,7 @@
           "step": 2,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Pabringan dapat Slot 1. Slot yang sudah dipakai tetangganya: belum ada. Dipilih duluan: saturasi 0, jalan 6.",
+          "text": "Jl. Pabringan dapat Slot 1. Slot yang sudah dipakai tetangganya: belum ada. Dipilih duluan: saturasi 0, jalan 8.",
           "colors": {
             "0": null,
             "1": null,
@@ -1705,7 +1669,7 @@
           "step": 3,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Panembahan Senopati dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1. Dipilih duluan: saturasi 1, jalan 6.",
+          "text": "Jl. Sriwedani dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1. Dipilih duluan: saturasi 1, jalan 7.",
           "colors": {
             "0": null,
             "1": null,
@@ -1722,13 +1686,13 @@
             "12": null,
             "13": null,
             "14": null,
-            "15": null,
+            "15": 1,
             "16": null,
             "17": null,
             "18": null,
-            "19": 1
+            "19": null
           },
-          "current": 19,
+          "current": 15,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -1738,7 +1702,7 @@
           "step": 4,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Mojar dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 4.",
+          "text": "Jl. Limaran dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 7.",
           "colors": {
             "0": null,
             "1": null,
@@ -1751,17 +1715,17 @@
             "8": null,
             "9": null,
             "10": 0,
-            "11": 2,
+            "11": null,
             "12": null,
             "13": null,
             "14": null,
-            "15": null,
+            "15": 1,
             "16": null,
-            "17": null,
+            "17": 2,
             "18": null,
-            "19": 1
+            "19": null
           },
-          "current": 11,
+          "current": 17,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -1771,12 +1735,12 @@
           "step": 5,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Mayor Suryotomo dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1, Slot 3. Dipilih duluan: saturasi 2, jalan 5.",
+          "text": "Jl. Panembahan Senopati dapat Slot 4. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3. Dipilih duluan: saturasi 3, jalan 7.",
           "colors": {
             "0": null,
             "1": null,
             "2": null,
-            "3": 1,
+            "3": null,
             "4": null,
             "5": null,
             "6": null,
@@ -1784,17 +1748,17 @@
             "8": null,
             "9": null,
             "10": 0,
-            "11": 2,
+            "11": null,
             "12": null,
             "13": null,
             "14": null,
-            "15": null,
+            "15": 1,
             "16": null,
-            "17": null,
+            "17": 2,
             "18": null,
-            "19": 1
+            "19": 3
           },
-          "current": 3,
+          "current": 19,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -1804,7 +1768,7 @@
           "step": 6,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Tilarso dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2, Slot 3. Dipilih duluan: saturasi 2, jalan 4.",
+          "text": "Jl. Mayor Suryotomo dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1, Slot 3, Slot 4. Dipilih duluan: saturasi 3, jalan 6.",
           "colors": {
             "0": null,
             "1": null,
@@ -1817,17 +1781,17 @@
             "8": null,
             "9": null,
             "10": 0,
-            "11": 2,
+            "11": null,
             "12": null,
             "13": null,
             "14": null,
-            "15": null,
-            "16": 0,
-            "17": null,
+            "15": 1,
+            "16": null,
+            "17": 2,
             "18": null,
-            "19": 1
+            "19": 3
           },
-          "current": 16,
+          "current": 3,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -1837,7 +1801,7 @@
           "step": 7,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Limaran dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 3.",
+          "text": "Jl. Mojar dapat Slot 5. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3, Slot 4. Dipilih duluan: saturasi 4, jalan 5.",
           "colors": {
             "0": null,
             "1": null,
@@ -1850,17 +1814,17 @@
             "8": null,
             "9": null,
             "10": 0,
-            "11": 2,
+            "11": 4,
             "12": null,
             "13": null,
             "14": null,
-            "15": null,
-            "16": 0,
+            "15": 1,
+            "16": null,
             "17": 2,
             "18": null,
-            "19": 1
+            "19": 3
           },
-          "current": 17,
+          "current": 11,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -1870,7 +1834,7 @@
           "step": 8,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Pasar Sore Malioboro dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1. Dipilih duluan: saturasi 1, jalan 4.",
+          "text": "Jl. Tilarso dapat Slot 6. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3, Slot 4, Slot 5. Dipilih duluan: saturasi 5, jalan 5.",
           "colors": {
             "0": null,
             "1": null,
@@ -1881,19 +1845,19 @@
             "6": null,
             "7": null,
             "8": null,
-            "9": 1,
+            "9": null,
             "10": 0,
-            "11": 2,
+            "11": 4,
             "12": null,
             "13": null,
             "14": null,
-            "15": null,
-            "16": 0,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": null,
-            "19": 1
+            "19": 3
           },
-          "current": 9,
+          "current": 16,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -1903,7 +1867,7 @@
           "step": 9,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. BeringHarjo dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 3.",
+          "text": "Titik Nol Kilometer Yogyakarta dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2, Slot 3, Slot 4. Dipilih duluan: saturasi 3, jalan 4.",
           "colors": {
             "0": null,
             "1": null,
@@ -1911,22 +1875,22 @@
             "3": 1,
             "4": null,
             "5": null,
-            "6": 2,
+            "6": null,
             "7": null,
             "8": null,
-            "9": 1,
+            "9": null,
             "10": 0,
-            "11": 2,
+            "11": 4,
             "12": null,
             "13": null,
             "14": null,
-            "15": null,
-            "16": 0,
+            "15": 1,
+            "16": 5,
             "17": 2,
-            "18": null,
-            "19": 1
+            "18": 0,
+            "19": 3
           },
-          "current": 6,
+          "current": 18,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -1936,7 +1900,7 @@
           "step": 10,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Taman Budaya Yogyakarta dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 2.",
+          "text": "Jl. BeringHarjo dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 4.",
           "colors": {
             "0": null,
             "1": null,
@@ -1947,19 +1911,19 @@
             "6": 2,
             "7": null,
             "8": null,
-            "9": 1,
+            "9": null,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": null,
             "14": null,
-            "15": null,
-            "16": 0,
+            "15": 1,
+            "16": 5,
             "17": 2,
-            "18": null,
-            "19": 1
+            "18": 0,
+            "19": 3
           },
-          "current": 12,
+          "current": 6,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -1969,10 +1933,10 @@
           "step": 11,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Remujung dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 3. Dipilih duluan: saturasi 1, jalan 3.",
+          "text": "Pasar Sore Malioboro dapat Slot 4. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3. Dipilih duluan: saturasi 3, jalan 4.",
           "colors": {
             "0": null,
-            "1": 0,
+            "1": null,
             "2": null,
             "3": 1,
             "4": null,
@@ -1980,19 +1944,19 @@
             "6": 2,
             "7": null,
             "8": null,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": null,
             "14": null,
-            "15": null,
-            "16": 0,
+            "15": 1,
+            "16": 5,
             "17": 2,
-            "18": null,
-            "19": 1
+            "18": 0,
+            "19": 3
           },
-          "current": 1,
+          "current": 9,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -2002,28 +1966,28 @@
           "step": 12,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Kebaya Bu Pur dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 2.",
+          "text": "Kebaya Bu Pur dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2, Slot 3. Dipilih duluan: saturasi 2, jalan 3.",
           "colors": {
             "0": null,
-            "1": 0,
-            "2": 2,
+            "1": null,
+            "2": 0,
             "3": 1,
             "4": null,
             "5": null,
             "6": 2,
             "7": null,
             "8": null,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": null,
             "14": null,
-            "15": null,
-            "16": 0,
+            "15": 1,
+            "16": 5,
             "17": 2,
-            "18": null,
-            "19": 1
+            "18": 0,
+            "19": 3
           },
           "current": 2,
           "uncolored": [],
@@ -2035,28 +1999,28 @@
           "step": 13,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Hamzah Batik dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2. Dipilih duluan: saturasi 1, jalan 3.",
+          "text": "Hamzah Batik dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 4. Dipilih duluan: saturasi 1, jalan 4.",
           "colors": {
             "0": null,
-            "1": 0,
-            "2": 2,
+            "1": null,
+            "2": 0,
             "3": 1,
             "4": null,
             "5": null,
             "6": 2,
             "7": null,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": null,
             "14": null,
-            "15": null,
-            "16": 0,
+            "15": 1,
+            "16": 5,
             "17": 2,
-            "18": null,
-            "19": 1
+            "18": 0,
+            "19": 3
           },
           "current": 8,
           "uncolored": [],
@@ -2071,25 +2035,25 @@
           "text": "Jl. Margo Mulyo dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1. Dipilih duluan: saturasi 1, jalan 3.",
           "colors": {
             "0": null,
-            "1": 0,
-            "2": 2,
+            "1": null,
+            "2": 0,
             "3": 1,
             "4": null,
             "5": null,
             "6": 2,
             "7": null,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": 1,
             "14": null,
-            "15": null,
-            "16": 0,
+            "15": 1,
+            "16": 5,
             "17": 2,
-            "18": null,
-            "19": 1
+            "18": 0,
+            "19": 3
           },
           "current": 13,
           "uncolored": [],
@@ -2101,30 +2065,30 @@
           "step": 15,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Titik Nol Kilometer Yogyakarta dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2. Dipilih duluan: saturasi 1, jalan 3.",
+          "text": "Museum Benteng Vredeburg dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 2.",
           "colors": {
             "0": null,
-            "1": 0,
-            "2": 2,
+            "1": null,
+            "2": 0,
             "3": 1,
             "4": null,
             "5": null,
             "6": 2,
             "7": null,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": 1,
-            "14": null,
-            "15": null,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
-          "current": 18,
+          "current": 14,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -2134,30 +2098,30 @@
           "step": 16,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Jl. Sriwedani dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 2.",
+          "text": "Jl. Remujung dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1. Dipilih duluan: saturasi 1, jalan 2.",
           "colors": {
             "0": null,
-            "1": 0,
-            "2": 2,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": null,
             "5": null,
             "6": 2,
             "7": null,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": 1,
-            "14": null,
-            "15": 2,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
-          "current": 15,
+          "current": 1,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -2167,28 +2131,28 @@
           "step": 17,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Kawasan Wisata Malioboro dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1. Dipilih duluan: saturasi 1, jalan 2.",
+          "text": "Kawasan Wisata Malioboro dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2. Dipilih duluan: saturasi 1, jalan 2.",
           "colors": {
-            "0": 1,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": null,
             "5": null,
             "6": 2,
             "7": null,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": 1,
-            "14": null,
-            "15": 2,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
           "current": 0,
           "uncolored": [],
@@ -2200,28 +2164,28 @@
           "step": 18,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Teras Malioboro 1 dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 2.",
+          "text": "Teras Malioboro 1 dapat Slot 2. Slot yang sudah dipakai tetangganya: Slot 1. Dipilih duluan: saturasi 1, jalan 2.",
           "colors": {
-            "0": 1,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": null,
             "5": null,
             "6": 2,
-            "7": 2,
+            "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": null,
             "13": 1,
-            "14": null,
-            "15": 2,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
           "current": 7,
           "uncolored": [],
@@ -2233,30 +2197,30 @@
           "step": 19,
           "type": "COLOR_ASSIGNED",
           "phase": "awal",
-          "text": "Museum Benteng Vredeburg dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2. Dipilih duluan: saturasi 1, jalan 1.",
+          "text": "Taman Budaya Yogyakarta dapat Slot 1. Slot yang sudah dipakai tetangganya: Slot 2. Dipilih duluan: saturasi 1, jalan 1.",
           "colors": {
-            "0": 1,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": null,
             "5": null,
             "6": 2,
-            "7": 2,
+            "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 2,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
-          "current": 14,
+          "current": 12,
           "uncolored": [],
           "reach": {},
           "conflict_edges": [],
@@ -2268,26 +2232,26 @@
           "phase": "awal",
           "text": "Pasar BeringHarjo dapat Slot 1. Slot yang sudah dipakai tetangganya: belum ada. Dipilih duluan: saturasi 0, jalan 0.",
           "colors": {
-            "0": 1,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": 0,
             "5": null,
             "6": 2,
-            "7": 2,
+            "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 2,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
           "current": 4,
           "uncolored": [],
@@ -2301,26 +2265,26 @@
           "phase": "awal",
           "text": "Pasar Tradisional BeringHarjo dapat Slot 1. Slot yang sudah dipakai tetangganya: belum ada. Dipilih duluan: saturasi 0, jalan 0.",
           "colors": {
-            "0": 1,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": 0,
             "5": 0,
             "6": 2,
-            "7": 2,
+            "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 2,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
           "current": 5,
           "uncolored": [],
@@ -2332,28 +2296,28 @@
           "step": 22,
           "type": "DONE",
           "phase": "awal",
-          "text": "DSATUR selesai: 3 slot dipakai, konflik tersisa 0.",
+          "text": "DSATUR selesai: 6 slot dipakai, konflik tersisa 0.",
           "colors": {
-            "0": 1,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": 0,
             "5": 0,
             "6": 2,
-            "7": 2,
+            "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 2,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
           "current": null,
           "uncolored": [],
@@ -2365,28 +2329,28 @@
           "step": 23,
           "type": "EVENT_SMOKE",
           "phase": "event",
-          "text": "Asap sate muncul di Pasar Sore Malioboro (Slot 2), menyebar 300 m. Titik dalam jangkauan: Jl. BeringHarjo (89 m), Jl. Pabringan (110 m), Hamzah Batik (170 m), Jl. Remujung (199 m), Teras Malioboro 1 (199 m), Jl. Margo Mulyo (208 m), Kawasan Wisata Malioboro (279 m). 4 titik baru dianggap bentrok dengannya.",
+          "text": "Asap sate muncul di Pasar Sore Malioboro (Slot 4), menyebar 300 m. Titik dalam jangkauan: Jl. BeringHarjo (89 m), Jl. Pabringan (110 m), Hamzah Batik (170 m), Teras Malioboro 1 (199 m), Jl. Margo Mulyo (208 m), Kawasan Wisata Malioboro (279 m), Kebaya Bu Pur (299 m). 4 titik baru dianggap bentrok dengannya.",
           "colors": {
-            "0": 1,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": 0,
             "5": 0,
             "6": 2,
-            "7": 2,
+            "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
+            "11": 4,
+            "12": 0,
             "13": 1,
-            "14": 0,
-            "15": 2,
-            "16": 0,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
           "current": 9,
           "uncolored": [],
@@ -2394,10 +2358,10 @@
             "6": 89.0,
             "10": 110.0,
             "8": 170.0,
-            "1": 199.0,
             "7": 199.0,
             "13": 208.0,
-            "0": 279.0
+            "0": 279.0,
+            "2": 299.0
           },
           "conflict_edges": [
             [
@@ -2405,7 +2369,7 @@
               9
             ],
             [
-              1,
+              2,
               9
             ],
             [
@@ -2424,36 +2388,33 @@
         },
         {
           "step": 24,
-          "type": "UNCOLOR",
+          "type": "NO_CLASH",
           "phase": "event",
-          "text": "Slot dicabut dari: Kawasan Wisata Malioboro, Jl. Margo Mulyo (sama-sama Slot 2 dengan Pasar Sore Malioboro).",
+          "text": "Tidak ada titik yang bentrok, semua slot tetap.",
           "colors": {
-            "0": null,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": 0,
             "5": 0,
             "6": 2,
-            "7": 2,
+            "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
-            "13": null,
-            "14": 0,
-            "15": 2,
-            "16": 0,
+            "11": 4,
+            "12": 0,
+            "13": 1,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
           "current": null,
-          "uncolored": [
-            0,
-            13
-          ],
+          "uncolored": [],
           "reach": {},
           "conflict_edges": [
             [
@@ -2461,7 +2422,7 @@
               9
             ],
             [
-              1,
+              2,
               9
             ],
             [
@@ -2480,136 +2441,30 @@
         },
         {
           "step": 25,
-          "type": "RECOLOR",
-          "phase": "event",
-          "text": "Kawasan Wisata Malioboro dapat Slot 4. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3. Dipilih duluan: saturasi 3, jalan 3.",
-          "colors": {
-            "0": 3,
-            "1": 0,
-            "2": 2,
-            "3": 1,
-            "4": 0,
-            "5": 0,
-            "6": 2,
-            "7": 2,
-            "8": 0,
-            "9": 1,
-            "10": 0,
-            "11": 2,
-            "12": 2,
-            "13": null,
-            "14": 0,
-            "15": 2,
-            "16": 0,
-            "17": 2,
-            "18": 0,
-            "19": 1
-          },
-          "current": 0,
-          "uncolored": [],
-          "reach": {},
-          "conflict_edges": [
-            [
-              0,
-              9
-            ],
-            [
-              1,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
-            ]
-          ],
-          "smoke": {
-            "node": 9,
-            "radius": 300
-          }
-        },
-        {
-          "step": 26,
-          "type": "RECOLOR",
-          "phase": "event",
-          "text": "Jl. Margo Mulyo dapat Slot 3. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2. Dipilih duluan: saturasi 2, jalan 4.",
-          "colors": {
-            "0": 3,
-            "1": 0,
-            "2": 2,
-            "3": 1,
-            "4": 0,
-            "5": 0,
-            "6": 2,
-            "7": 2,
-            "8": 0,
-            "9": 1,
-            "10": 0,
-            "11": 2,
-            "12": 2,
-            "13": 2,
-            "14": 0,
-            "15": 2,
-            "16": 0,
-            "17": 2,
-            "18": 0,
-            "19": 1
-          },
-          "current": 13,
-          "uncolored": [],
-          "reach": {},
-          "conflict_edges": [
-            [
-              0,
-              9
-            ],
-            [
-              1,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
-            ]
-          ],
-          "smoke": {
-            "node": 9,
-            "radius": 300
-          }
-        },
-        {
-          "step": 27,
           "type": "DONE",
           "phase": "event",
-          "text": "Selesai setelah asap: 4 slot dipakai, konflik tersisa 0.",
+          "text": "Selesai setelah asap: 6 slot dipakai, konflik tersisa 0.",
           "colors": {
-            "0": 3,
-            "1": 0,
-            "2": 2,
+            "0": 0,
+            "1": 1,
+            "2": 0,
             "3": 1,
             "4": 0,
             "5": 0,
             "6": 2,
-            "7": 2,
+            "7": 1,
             "8": 0,
-            "9": 1,
+            "9": 3,
             "10": 0,
-            "11": 2,
-            "12": 2,
-            "13": 2,
-            "14": 0,
-            "15": 2,
-            "16": 0,
+            "11": 4,
+            "12": 0,
+            "13": 1,
+            "14": 2,
+            "15": 1,
+            "16": 5,
             "17": 2,
             "18": 0,
-            "19": 1
+            "19": 3
           },
           "current": null,
           "uncolored": [],
@@ -2620,7 +2475,7 @@
               9
             ],
             [
-              1,
+              2,
               9
             ],
             [
@@ -2644,220 +2499,220 @@
     {
       "node": 0,
       "greedy": {
-        "slots": 4,
-        "recolored": 2
+        "slots": 6,
+        "recolored": 1
       },
       "dsatur": {
-        "slots": 4,
-        "recolored": 2
+        "slots": 6,
+        "recolored": 1
       }
     },
     {
       "node": 1,
       "greedy": {
-        "slots": 4,
-        "recolored": 3
+        "slots": 6,
+        "recolored": 2
       },
       "dsatur": {
-        "slots": 4,
+        "slots": 6,
         "recolored": 2
       }
     },
     {
       "node": 2,
       "greedy": {
-        "slots": 4,
+        "slots": 7,
         "recolored": 1
       },
       "dsatur": {
-        "slots": 4,
+        "slots": 7,
         "recolored": 1
       }
     },
     {
       "node": 3,
       "greedy": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       },
       "dsatur": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       }
     },
     {
       "node": 4,
       "greedy": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       },
       "dsatur": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       }
     },
     {
       "node": 5,
       "greedy": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       },
       "dsatur": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       }
     },
     {
       "node": 6,
       "greedy": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 2
       },
       "dsatur": {
-        "slots": 4,
-        "recolored": 1
+        "slots": 6,
+        "recolored": 0
       }
     },
     {
       "node": 7,
       "greedy": {
-        "slots": 4,
+        "slots": 6,
         "recolored": 3
       },
       "dsatur": {
-        "slots": 4,
-        "recolored": 1
+        "slots": 6,
+        "recolored": 2
       }
     },
     {
       "node": 8,
       "greedy": {
-        "slots": 4,
-        "recolored": 3
+        "slots": 7,
+        "recolored": 2
       },
       "dsatur": {
-        "slots": 4,
-        "recolored": 3
+        "slots": 7,
+        "recolored": 2
       }
     },
     {
       "node": 9,
       "greedy": {
-        "slots": 4,
-        "recolored": 3
+        "slots": 6,
+        "recolored": 0
       },
       "dsatur": {
-        "slots": 4,
-        "recolored": 2
+        "slots": 6,
+        "recolored": 0
       }
     },
     {
       "node": 10,
       "greedy": {
-        "slots": 3,
-        "recolored": 0
+        "slots": 6,
+        "recolored": 2
       },
       "dsatur": {
-        "slots": 4,
+        "slots": 6,
         "recolored": 2
       }
     },
     {
       "node": 11,
       "greedy": {
-        "slots": 4,
-        "recolored": 2
+        "slots": 6,
+        "recolored": 0
       },
       "dsatur": {
-        "slots": 4,
-        "recolored": 2
+        "slots": 6,
+        "recolored": 0
       }
     },
     {
       "node": 12,
       "greedy": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       },
       "dsatur": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       }
     },
     {
       "node": 13,
       "greedy": {
-        "slots": 4,
+        "slots": 6,
         "recolored": 3
       },
       "dsatur": {
-        "slots": 4,
+        "slots": 6,
         "recolored": 2
       }
     },
     {
       "node": 14,
       "greedy": {
-        "slots": 3,
-        "recolored": 1
+        "slots": 6,
+        "recolored": 0
       },
       "dsatur": {
-        "slots": 4,
-        "recolored": 1
+        "slots": 6,
+        "recolored": 0
       }
     },
     {
       "node": 15,
       "greedy": {
-        "slots": 3,
-        "recolored": 0
+        "slots": 7,
+        "recolored": 1
       },
       "dsatur": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       }
     },
     {
       "node": 16,
       "greedy": {
-        "slots": 3,
-        "recolored": 0
+        "slots": 7,
+        "recolored": 1
       },
       "dsatur": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       }
     },
     {
       "node": 17,
       "greedy": {
-        "slots": 4,
-        "recolored": 1
+        "slots": 6,
+        "recolored": 0
       },
       "dsatur": {
-        "slots": 4,
-        "recolored": 1
+        "slots": 6,
+        "recolored": 0
       }
     },
     {
       "node": 18,
       "greedy": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       },
       "dsatur": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       }
     },
     {
       "node": 19,
       "greedy": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       },
       "dsatur": {
-        "slots": 3,
+        "slots": 6,
         "recolored": 0
       }
     }
