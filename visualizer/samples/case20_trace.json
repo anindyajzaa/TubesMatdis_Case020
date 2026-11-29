@@ -1,7 +1,7 @@
 {
   "meta": {
     "case_id": "case_20_asap_sate",
-    "title": "Pengaturan Giliran Evakuasi: Asap Sate di Kawasan Malioboro",
+    "title": "Pengaturan Giliran Membakar Sate: Asap Sate di Kawasan Malioboro",
     "description": "Graph Coloring / Conflict Scheduling. Node = lokasi tukang sate di sekitar Malioboro, warna = time-slot giliran membakar sate. Dua titik yang terhubung jalan tidak boleh satu slot agar asap tidak menumpuk. Bobot edge = jarak jalan (meter). Event: asap sate menutup visibilitas di satu titik dan menyebar sejauh radius tertentu."
   },
   "nodes": [
@@ -639,7 +639,7 @@
     }
   ],
   "event": {
-    "node": 9,
+    "node": 16,
     "radius": 300,
     "description": "Kepulan asap sate tebal menutup visibilitas di Pasar Sore Malioboro! Titik dalam jangkauan asap ikut berisiko bentrok, jadi slot-nya dihitung ulang."
   },
@@ -649,13 +649,15 @@
       "title": "Greedy (urut ID)",
       "summary": {
         "slots_awal": 6,
-        "slots_event": 6,
+        "slots_event": 7,
         "steps_awal": 22,
-        "steps_total": 25,
-        "recolored": [],
+        "steps_total": 26,
+        "recolored": [
+          15
+        ],
         "conflicts": 0,
-        "ms_awal": 0.2982,
-        "ms_event": 0.1237,
+        "ms_awal": 0.8215,
+        "ms_event": 0.3696,
         "sizes_awal": {
           "0": 8,
           "1": 5,
@@ -668,9 +670,10 @@
           "0": 8,
           "1": 5,
           "2": 3,
-          "3": 2,
+          "3": 1,
           "4": 1,
-          "5": 1
+          "5": 1,
+          "6": 1
         }
       },
       "frames": [
@@ -1404,7 +1407,7 @@
           "step": 23,
           "type": "EVENT_SMOKE",
           "phase": "event",
-          "text": "Asap sate muncul di Pasar Sore Malioboro (Slot 3), menyebar 300 m. Titik dalam jangkauan: Jl. BeringHarjo (89 m), Jl. Pabringan (110 m), Hamzah Batik (170 m), Teras Malioboro 1 (199 m), Jl. Margo Mulyo (208 m), Kawasan Wisata Malioboro (279 m), Kebaya Bu Pur (299 m). 4 titik baru dianggap bentrok dengannya.",
+          "text": "Asap sate muncul di Jl. Tilarso (Slot 4), menyebar 300 m. Titik dalam jangkauan: Jl. Mojar (100 m), Jl. Limaran (100 m), Jl. Mayor Suryotomo (200 m), Jl. Panembahan Senopati (210 m), Jl. Sriwedani (250 m), Taman Budaya Yogyakarta (280 m). 2 titik baru dianggap bentrok dengannya.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1427,45 +1430,36 @@
             "18": 0,
             "19": 5
           },
-          "current": 9,
+          "current": 16,
           "uncolored": [],
           "reach": {
-            "6": 89.0,
-            "10": 110.0,
-            "8": 170.0,
-            "7": 199.0,
-            "13": 208.0,
-            "0": 279.0,
-            "2": 299.0
+            "11": 100.0,
+            "17": 100.0,
+            "3": 200.0,
+            "19": 210.0,
+            "15": 250.0,
+            "12": 280.0
           },
           "conflict_edges": [
             [
-              0,
-              9
+              12,
+              16
             ],
             [
-              2,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
+              15,
+              16
             ]
           ],
           "smoke": {
-            "node": 9,
+            "node": 16,
             "radius": 300
           }
         },
         {
           "step": 24,
-          "type": "NO_CLASH",
+          "type": "UNCOLOR",
           "phase": "event",
-          "text": "Tidak ada titik yang bentrok, semua slot tetap.",
+          "text": "Slot dicabut dari: Jl. Sriwedani (sama-sama Slot 4 dengan Jl. Tilarso).",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1482,43 +1476,37 @@
             "12": 0,
             "13": 1,
             "14": 2,
-            "15": 3,
+            "15": null,
             "16": 3,
             "17": 4,
             "18": 0,
             "19": 5
           },
           "current": null,
-          "uncolored": [],
+          "uncolored": [
+            15
+          ],
           "reach": {},
           "conflict_edges": [
             [
-              0,
-              9
+              12,
+              16
             ],
             [
-              2,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
+              15,
+              16
             ]
           ],
           "smoke": {
-            "node": 9,
+            "node": 16,
             "radius": 300
           }
         },
         {
           "step": 25,
-          "type": "DONE",
+          "type": "RECOLOR",
           "phase": "event",
-          "text": "Selesai setelah asap: 6 slot dipakai, konflik tersisa 0.",
+          "text": "Jl. Sriwedani dapat Slot 7. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3, Slot 4, Slot 5, Slot 6.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -1535,7 +1523,52 @@
             "12": 0,
             "13": 1,
             "14": 2,
-            "15": 3,
+            "15": 6,
+            "16": 3,
+            "17": 4,
+            "18": 0,
+            "19": 5
+          },
+          "current": 15,
+          "uncolored": [],
+          "reach": {},
+          "conflict_edges": [
+            [
+              12,
+              16
+            ],
+            [
+              15,
+              16
+            ]
+          ],
+          "smoke": {
+            "node": 16,
+            "radius": 300
+          }
+        },
+        {
+          "step": 26,
+          "type": "DONE",
+          "phase": "event",
+          "text": "Selesai setelah asap: 7 slot dipakai, konflik tersisa 0.",
+          "colors": {
+            "0": 0,
+            "1": 1,
+            "2": 0,
+            "3": 1,
+            "4": 0,
+            "5": 0,
+            "6": 1,
+            "7": 1,
+            "8": 0,
+            "9": 2,
+            "10": 0,
+            "11": 2,
+            "12": 0,
+            "13": 1,
+            "14": 2,
+            "15": 6,
             "16": 3,
             "17": 4,
             "18": 0,
@@ -1546,24 +1579,16 @@
           "reach": {},
           "conflict_edges": [
             [
-              0,
-              9
+              12,
+              16
             ],
             [
-              2,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
+              15,
+              16
             ]
           ],
           "smoke": {
-            "node": 9,
+            "node": 16,
             "radius": 300
           }
         }
@@ -1579,8 +1604,8 @@
         "steps_total": 25,
         "recolored": [],
         "conflicts": 0,
-        "ms_awal": 0.4505,
-        "ms_event": 0.1439,
+        "ms_awal": 1.1386,
+        "ms_event": 0.3174,
         "sizes_awal": {
           "0": 8,
           "1": 5,
@@ -2329,7 +2354,7 @@
           "step": 23,
           "type": "EVENT_SMOKE",
           "phase": "event",
-          "text": "Asap sate muncul di Pasar Sore Malioboro (Slot 4), menyebar 300 m. Titik dalam jangkauan: Jl. BeringHarjo (89 m), Jl. Pabringan (110 m), Hamzah Batik (170 m), Teras Malioboro 1 (199 m), Jl. Margo Mulyo (208 m), Kawasan Wisata Malioboro (279 m), Kebaya Bu Pur (299 m). 4 titik baru dianggap bentrok dengannya.",
+          "text": "Asap sate muncul di Jl. Tilarso (Slot 6), menyebar 300 m. Titik dalam jangkauan: Jl. Mojar (100 m), Jl. Limaran (100 m), Jl. Mayor Suryotomo (200 m), Jl. Panembahan Senopati (210 m), Jl. Sriwedani (250 m), Taman Budaya Yogyakarta (280 m). 2 titik baru dianggap bentrok dengannya.",
           "colors": {
             "0": 0,
             "1": 1,
@@ -2352,37 +2377,28 @@
             "18": 0,
             "19": 3
           },
-          "current": 9,
+          "current": 16,
           "uncolored": [],
           "reach": {
-            "6": 89.0,
-            "10": 110.0,
-            "8": 170.0,
-            "7": 199.0,
-            "13": 208.0,
-            "0": 279.0,
-            "2": 299.0
+            "11": 100.0,
+            "17": 100.0,
+            "3": 200.0,
+            "19": 210.0,
+            "15": 250.0,
+            "12": 280.0
           },
           "conflict_edges": [
             [
-              0,
-              9
+              12,
+              16
             ],
             [
-              2,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
+              15,
+              16
             ]
           ],
           "smoke": {
-            "node": 9,
+            "node": 16,
             "radius": 300
           }
         },
@@ -2418,24 +2434,16 @@
           "reach": {},
           "conflict_edges": [
             [
-              0,
-              9
+              12,
+              16
             ],
             [
-              2,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
+              15,
+              16
             ]
           ],
           "smoke": {
-            "node": 9,
+            "node": 16,
             "radius": 300
           }
         },
@@ -2471,24 +2479,16 @@
           "reach": {},
           "conflict_edges": [
             [
-              0,
-              9
+              12,
+              16
             ],
             [
-              2,
-              9
-            ],
-            [
-              7,
-              9
-            ],
-            [
-              9,
-              13
+              15,
+              16
             ]
           ],
           "smoke": {
-            "node": 9,
+            "node": 16,
             "radius": 300
           }
         }

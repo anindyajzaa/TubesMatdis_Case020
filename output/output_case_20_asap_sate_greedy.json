@@ -1,11 +1,11 @@
 {
   "metadata": {
     "case_id": "case_20_asap_sate",
-    "title": "Pengaturan Giliran Evakuasi: Asap Sate di Kawasan Malioboro",
+    "title": "Pengaturan Giliran Membakar Sate: Asap Sate di Kawasan Malioboro",
     "description": "Graph Coloring / Conflict Scheduling. Node = lokasi tukang sate di sekitar Malioboro, warna = time-slot giliran membakar sate. Dua titik yang terhubung jalan tidak boleh satu slot agar asap tidak menumpuk. Bobot edge = jarak jalan (meter). Event: asap sate menutup visibilitas di satu titik dan menyebar sejauh radius tertentu.",
     "algorithm": "GreedyColoring"
   },
-  "total_steps": 25,
+  "total_steps": 26,
   "initial_topology": {
     "nodes": [
       {
@@ -1171,7 +1171,7 @@
       "event_type": "EVENT_SMOKE",
       "mutations": {
         "phase": "event",
-        "action_narrative": "Asap sate muncul di Pasar Sore Malioboro (Slot 3), menyebar 300 m. Titik dalam jangkauan: Jl. BeringHarjo (89 m), Jl. Pabringan (110 m), Hamzah Batik (170 m), Teras Malioboro 1 (199 m), Jl. Margo Mulyo (208 m), Kawasan Wisata Malioboro (279 m), Kebaya Bu Pur (299 m). 4 titik baru dianggap bentrok dengannya.",
+        "action_narrative": "Asap sate muncul di Jl. Tilarso (Slot 4), menyebar 300 m. Titik dalam jangkauan: Jl. Mojar (100 m), Jl. Limaran (100 m), Jl. Mayor Suryotomo (200 m), Jl. Panembahan Senopati (210 m), Jl. Sriwedani (250 m), Taman Budaya Yogyakarta (280 m). 2 titik baru dianggap bentrok dengannya.",
         "colors": {
           "0": 0,
           "1": 1,
@@ -1196,48 +1196,37 @@
         },
         "conflict_edges": [
           [
-            0,
-            9
+            12,
+            16
           ],
           [
-            2,
-            9
-          ],
-          [
-            7,
-            9
-          ],
-          [
-            9,
-            13
+            15,
+            16
           ]
         ],
-        "target_node": 9,
+        "target_node": 16,
         "radius": 300,
         "reach": {
-          "6": 89.0,
-          "10": 110.0,
-          "8": 170.0,
-          "7": 199.0,
-          "13": 208.0,
-          "0": 279.0,
-          "2": 299.0
+          "11": 100.0,
+          "17": 100.0,
+          "3": 200.0,
+          "19": 210.0,
+          "15": 250.0,
+          "12": 280.0
         },
         "new_conflicts": [
-          0,
-          2,
-          7,
-          13
+          12,
+          15
         ],
         "slots_before": 6
       }
     },
     {
       "step": 24,
-      "event_type": "NO_CLASH",
+      "event_type": "UNCOLOR",
       "mutations": {
         "phase": "event",
-        "action_narrative": "Tidak ada titik yang bentrok, semua slot tetap.",
+        "action_narrative": "Slot dicabut dari: Jl. Sriwedani (sama-sama Slot 4 dengan Jl. Tilarso).",
         "colors": {
           "0": 0,
           "1": 1,
@@ -1254,7 +1243,7 @@
           "12": 0,
           "13": 1,
           "14": 2,
-          "15": 3,
+          "15": null,
           "16": 3,
           "17": 4,
           "18": 0,
@@ -1262,30 +1251,25 @@
         },
         "conflict_edges": [
           [
-            0,
-            9
+            12,
+            16
           ],
           [
-            2,
-            9
-          ],
-          [
-            7,
-            9
-          ],
-          [
-            9,
-            13
+            15,
+            16
           ]
+        ],
+        "uncolored": [
+          15
         ]
       }
     },
     {
       "step": 25,
-      "event_type": "DONE",
+      "event_type": "RECOLOR",
       "mutations": {
         "phase": "event",
-        "action_narrative": "Selesai setelah asap: 6 slot dipakai, konflik tersisa 0.",
+        "action_narrative": "Jl. Sriwedani dapat Slot 7. Slot yang sudah dipakai tetangganya: Slot 1, Slot 2, Slot 3, Slot 4, Slot 5, Slot 6.",
         "colors": {
           "0": 0,
           "1": 1,
@@ -1302,7 +1286,7 @@
           "12": 0,
           "13": 1,
           "14": 2,
-          "15": 3,
+          "15": 6,
           "16": 3,
           "17": 4,
           "18": 0,
@@ -1310,31 +1294,74 @@
         },
         "conflict_edges": [
           [
-            0,
-            9
+            12,
+            16
           ],
           [
-            2,
-            9
-          ],
-          [
-            7,
-            9
-          ],
-          [
-            9,
-            13
+            15,
+            16
           ]
         ],
-        "num_colors": 6,
+        "current_node": 15,
+        "assigned_color": 6,
+        "neighbor_colors": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "step": 26,
+      "event_type": "DONE",
+      "mutations": {
+        "phase": "event",
+        "action_narrative": "Selesai setelah asap: 7 slot dipakai, konflik tersisa 0.",
+        "colors": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 1,
+          "8": 0,
+          "9": 2,
+          "10": 0,
+          "11": 2,
+          "12": 0,
+          "13": 1,
+          "14": 2,
+          "15": 6,
+          "16": 3,
+          "17": 4,
+          "18": 0,
+          "19": 5
+        },
+        "conflict_edges": [
+          [
+            12,
+            16
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "num_colors": 7,
         "conflicts": 0,
         "slot_sizes": {
           "0": 8,
           "1": 5,
           "2": 3,
-          "3": 2,
+          "3": 1,
           "4": 1,
-          "5": 1
+          "5": 1,
+          "6": 1
         }
       }
     }
