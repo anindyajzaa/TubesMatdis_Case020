@@ -14,13 +14,15 @@
   const $ = (id) => document.getElementById(id);
 
   // Warna slot (aman untuk buta warna) + warna angka di dalam titik
-  const SLOT = [
-    { bg: "#56B4E9", fg: "#0b1f2e" },
-    { bg: "#E69F00", fg: "#2b1c00" },
-    { bg: "#009E73", fg: "#ffffff" },
-    { bg: "#CC79A7", fg: "#2e0f20" },
-    { bg: "#0072B2", fg: "#ffffff" },
-    { bg: "#D55E00", fg: "#ffffff" },
+    const SLOT = [
+    { bg: "#56B4E9", fg: "#0b1f2e" },  // slot 1 biru muda
+    { bg: "#E69F00", fg: "#2b1c00" },  // slot 2 oranye
+    { bg: "#009E73", fg: "#ffffff" },  // slot 3 hijau
+    { bg: "#CC79A7", fg: "#2e0f20" },  // slot 4 pink
+    { bg: "#0072B2", fg: "#ffffff" },  // slot 5 biru tua
+    { bg: "#D55E00", fg: "#ffffff" },  // slot 6 merah bata
+    { bg: "#F0E442", fg: "#2b2900" },  // slot 7 kuning (baru)
+    { bg: "#9A9A9A", fg: "#111111" },  // slot 8 abu-abu (baru, cadangan)
   ];
   // Posisi label tiap titik: t=atas, b=bawah, l=kiri, r=kanan (default: bawah)
   const SIDE = { 0: "t", 1: "t", 2: "t", 3: "t", 4: "t", 5: "t", 6: "r", 7: "l", 8: "l", 9: "b",
